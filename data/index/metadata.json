@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-12-08T15:48:03.066703Z",
+  "built_at": "2026-12-09T18:12:49.874608Z",
   "embedding_model": "BAAI/bge-small-en-v1.5",
   "embedding_provider": "local",
-  "chunk_count": 47,
+  "chunk_count": 51,
   "collection_name": "hdfc_faq_corpus",
   "schemes": [
     {
@@ -16,7 +16,7 @@
         "midcap",
         "hdfc midcap"
       ],
-      "last_fetched_at": "2026-12-08"
+      "last_fetched_at": "2026-12-09"
     },
     {
       "slug": "hdfc-small-cap-fund-direct-growth",
@@ -28,7 +28,7 @@
         "hdfc small cap",
         "smallcap"
       ],
-      "last_fetched_at": "2026-12-08"
+      "last_fetched_at": "2026-12-09"
     },
     {
       "slug": "hdfc-large-cap-fund-direct-growth",
@@ -40,7 +40,7 @@
         "hdfc large cap",
         "largecap"
       ],
-      "last_fetched_at": "2026-12-08"
+      "last_fetched_at": "2026-12-09"
     },
     {
       "slug": "hdfc-gold-etf-fund-of-fund-direct-plan-growth",
@@ -53,7 +53,7 @@
         "hdfc gold fof",
         "gold fund of fund"
       ],
-      "last_fetched_at": "2026-12-08"
+      "last_fetched_at": "2026-12-09"
     },
     {
       "slug": "hdfc-defence-fund-direct-growth",
@@ -66,7 +66,7 @@
         "hdfc defence",
         "hdfc defense"
       ],
-      "last_fetched_at": "2026-12-08"
+      "last_fetched_at": "2026-12-09"
     }
   ]
 }
