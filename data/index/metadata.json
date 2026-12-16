@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-16T00:38:33.556679Z",
+  "built_at": "2026-12-16T15:33:45.064592Z",
   "embedding_model": "BAAI/bge-small-en-v1.5",
   "embedding_provider": "local",
   "chunk_count": 51,
